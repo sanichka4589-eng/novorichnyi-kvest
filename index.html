@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b19"><title>Для Сєрого — Новорічний квест</title>
+<style>
+:root{--gold:#f1ca7b;--cream:#fff4df;--muted:#c0c9bf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% -10%,#355846 0,#172920 34%,#0b1411 75%,#070c0a 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20px 0;pointer-events:none;z-index:0;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff9 50%,transparent 60%),radial-gradient(1.5px 1.5px at 80px 120px,#fff9 50%,transparent 60%),radial-gradient(2px 2px at 160px 70px,#fff8 50%,transparent 60%),radial-gradient(1px 1px at 240px 180px,#fff9 50%,transparent 60%);background-size:280px 230px;animation:snowfall 13s linear infinite}
+@keyframes snowfall{to{transform:translateY(230px)}}@keyframes fadeUp{from{opacity:0;transform:translateY(25px) scale(.985);filter:blur(4px)}to{opacity:1;transform:none;filter:blur(0)}}@keyframes pulse{50%{box-shadow:0 0 34px 2px #e8c47622}}@keyframes float{50%{transform:translateY(-7px)}}@keyframes shine{0%,65%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+main{position:relative;z-index:1;width:min(760px,92vw);margin:auto;padding:26px 0 54px}
+.top{display:flex;justify-content:space-between;gap:10px;color:#e9ca8a;font:10px Arial,sans-serif;letter-spacing:2px}
+.hero{text-align:center;padding:30px 0 8px}.seal{width:76px;height:76px;margin:0 auto 18px;border:1px solid #d8b76c88;border-radius:50%;display:grid;place-items:center;font-size:34px;background:linear-gradient(145deg,#263d30,#101b16);box-shadow:0 0 35px #e6c16c22;animation:float 4s ease-in-out infinite}
+.kicker,.subtitle{font:10px Arial,sans-serif;letter-spacing:3px;color:var(--muted)}h1{font-size:clamp(38px,9vw,68px);line-height:.98;margin:13px 0;color:var(--gold);text-shadow:0 3px 28px #e4bd6944;letter-spacing:1px}.subtitle{font-size:11px;color:#c1c9bd}
+.panel{position:relative;margin-top:25px;padding:clamp(23px,5vw,42px);border:1px solid #d7b66b66;border-radius:22px;background:linear-gradient(145deg,#20362bef,#101b17f5);box-shadow:0 24px 75px #0007;animation:pulse 5s ease-in-out infinite;overflow:hidden}
+.panel:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(115deg,transparent 20%,#fff1 48%,transparent 70%);transform:translateX(-120%);animation:shine 9s ease-in-out infinite}.panel>*{position:relative;z-index:1}
+.tag{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--gold)}h2{font-size:clamp(25px,5vw,34px);margin:13px 0 18px;color:#f4d99e}
+p{font-size:clamp(16px,2.5vw,18px);line-height:1.72;color:#f1eadb;margin:12px 0}.small{font-size:13px;color:var(--muted)}.emphasis{color:var(--gold);font-weight:bold}
+button{display:block;width:100%;margin-top:24px;padding:17px 18px;border:1px solid #f4d795;border-radius:12px;background:linear-gradient(110deg,#c99b4e,#f4d795);color:#18231b;font:bold 12px Arial,sans-serif;letter-spacing:1.4px;cursor:pointer;transition:transform .25s,filter .25s,box-shadow .25s;box-shadow:0 9px 25px #d8ad5a26}
+button:hover{transform:translateY(-3px);filter:brightness(1.08);box-shadow:0 13px 30px #d8ad5a44}button:active{transform:scale(.98)}button.ghost{background:#14231d;color:var(--gold);box-shadow:none}
+.hidden{display:none!important}.stage{animation:fadeUp .65s cubic-bezier(.2,.75,.2,1) both}.divider{height:1px;background:linear-gradient(90deg,transparent,#c49a4daa,transparent);margin:24px 0}.note{border-left:2px solid var(--gold);padding:3px 0 3px 17px;margin:22px 0}.footer{text-align:center;margin:28px 0 0;color:#91a094;font:9px Arial,sans-serif;letter-spacing:2px}.progress{display:flex;justify-content:center;gap:7px;margin:24px 0 0}.dot{width:7px;height:7px;border-radius:50%;background:#66786b}.dot.on{background:var(--gold);box-shadow:0 0 12px #f1ca7b}
+</style></head>
+<body><main>
+<div class="top"><span>ЗАСЕКРЕЧЕНО · 30.12.2026</span><span>🎄 WINTER FILE</span></div>
+<header class="hero"><div class="seal">🎁</div><div class="kicker">ЦЕ ПОСЛАННЯ ТІЛЬКИ ДЛЯ ТЕБЕ</div><h1>СЄРИЙ,<br>ЦЕ ДЛЯ ТЕБЕ</h1><div class="subtitle">МАЛЕНЬКА НОВОРІЧНА ПРИГОДА</div></header>
+
+<section class="panel stage" id="s0">
+<div class="tag">✦ ПЕРЕД ТИМ, ЯК ПОЧНЕМО</div><h2>Привіт, Сєрий ❤️</h2>
+<p>Якщо ти відкрив цей сайт, значить, QR-код спрацював. І, скоріш за все, ти вже думаєш: «Так, а де подарунок і що це взагалі за прикол?»</p>
+<p>Ну що ж, почнемо з головного. Той подарунок, який я тобі вручив, — <span class="emphasis">це ще не обов'язково той самий подарунок</span>. 😂 Може, так, а може, я просто вирішив трохи тебе заплутати.</p>
+<p>Я захотів зробити цього року не просто вручення подарунка, а маленьку пригоду, яку ти, сподіваюся, запам'ятаєш. Тому доведеться пройти кілька підказок. Десь треба буде згадати минуле, десь уважно подивитися навколо, а десь — не поспішати з висновками.</p>
+<p>І не думай, що я просто так витратив час на цей сайт. Я справді хотів зробити для тебе щось особливе. Тож давай, Сєрий, подивимось, наскільки ти уважний. ❤️</p>
+<button onclick="go(1)">ПОЧАТИ КВЕСТ →</button><div class="progress"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+</section>
+
+<section class="panel hidden" id="s1">
+<div class="tag">✦ ЕТАП 01 · СПОГАДИ</div><h2>Перша підказка 🔎</h2>
+<p>Для початку хочу, щоб ти трохи покопався у своїй пам'яті. Згадай одне місце, де колись міг проводити просто купу часу. Настільки багато, що, напевно, знав там кожен куточок.</p>
+<p>Тоді тобі це місце було дуже цікаве, ти міг там зависати годинами. А зараз, можливо, проходиш повз і навіть особливо не звертаєш уваги. Так буває: інтереси змінюються, з'являється щось нове, а старі звички потроху залишаються в минулому.</p>
+<p>Але цього разу не просто згадуй. <span class="emphasis">Подумай, яке місце я маю на увазі, і перевір його уважно.</span> Бо саме там на тебе чекає те, заради чого ти взагалі почав цей квест.</p>
+<p>Не буду називати його прямо — це ж підказка, а не готова відповідь. 😉</p>
+<button onclick="go(2)">ЗДАЄТЬСЯ, Я ЗДОГАДАВСЯ →</button><div class="progress"><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i></div>
+</section>
+
+<section class="panel hidden" id="s2">
+<div class="tag">✦ ЕТАП 02 · ТВОЇ ЗВИЧКИ</div><h2>Тепер подумай про мої руки 🖐️</h2>
+<p>Добре, а тепер буде трохи інша підказка. Є одне місце, де мої руки буквально постійно «живуть». Ти можеш навіть не помічати, що вони там лежать, бо це вже стало для тебе звичною картиною.</p>
+<p>Вони там лежать, поки я знову граю за комп’ютером, а пальці тим часом не відпочивають: то натискають, то клацають, то швидко перебирають клавіші. Я можу так захопитися грою, що й не помічаю, як минає час.</p>
+<p>Я думаю, ти вже приблизно зрозумів, про яке місце я говорю. Але не шукай там, де за комп’ютером сидиш ти. Згадай, де зазвичай лежать саме мої руки, коли я граю. Подивись уважно — відповідь ближче, ніж здається.</p>
+<button class="ghost" onclick="document.getElementById('extra2').classList.toggle('hidden')">ТРЕБА ЩЕ ТРОХИ ДОПОМОГИ</button>
+<p id="extra2" class="small hidden">Згадай, за чим я проводжу стільки часу, коли граю на ПК. 😉</p>
+<button onclick="go(3)">Є ІДЕЯ. ПОКАЗУЙ ДАЛІ →</button><div class="progress"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i></div>
+</section>
+
+<section class="panel hidden" id="s3">
+<div class="tag">✦ ЕТАП 03 · УВАЖНІСТЬ</div><h2>Останній маленький натяк 👀</h2>
+<p>Ну що, детективе, ще не втомився? Тоді тримай іще одну підказку. Цього разу не шукай відповідь одразу там, куди першою падає думка.</p>
+<p>Уяви, що ти дивишся на все з іншого боку. Те, що спочатку здається «вище», може підказати зовсім інший напрямок, якщо трохи змінити точку зору. А ще згадай, яка річ у домі щороку створює найбільше новорічного настрою і збирає навколо себе всі прикраси.</p>
+<p>Не сприймай ці слова буквально й не шукай написану відповідь. Просто склади все докупи, подивись уважно та довірся своїй кмітливості.</p>
+<p class="emphasis">Я більше нічого не підказуватиму. Цього разу ти маєш сам усе знайти. 😏</p>
+<div class="divider"></div><p>І, Сєрий, незалежно від того, скільки часу в тебе піде, сподіваюся, тобі сподобається ця маленька пригода. З Новим роком! ❤️🎄</p>
+<div class="footer">КВЕСТ СТВОРЕНО ДЛЯ СЄРОГО · З ТЕПЛОМ</div>
+</section>
+</main>
+<script>
+function go(n){document.querySelectorAll('main section').forEach(s=>{s.classList.add('hidden');s.classList.remove('stage')});const next=document.getElementById('s'+n);next.classList.remove('hidden');next.classList.add('stage');window.scrollTo({top:0,behavior:'smooth'});}
+</script></body></html>
